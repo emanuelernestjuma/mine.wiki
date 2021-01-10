@@ -1,1 +1,2 @@
- | yyyr| dgfgj|
+ | comand  | description |
+ |---------|-------------|
